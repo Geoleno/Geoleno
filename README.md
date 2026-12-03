@@ -1,13 +1,13 @@
 # Hi, I'm Michael 👋
 
-**AI / ML Engineer · Software Engineer**
+**AI/ML Engineer · Software Engineer · Product**
 
 Computer Science student (Intelligent Systems) at BINUS University and a Junior Developer at the **Apple Developer Academy @BINUS**. I build and ship AI-powered iOS and web applications — from on-device computer vision to full product prototypes — and I've led most of my projects end-to-end as **Project Manager** or **Tech Lead**.
 
 I care most about continuous learning and building things that create real impact for the people who use them.
 
-- 🎓 B.Sc. Computer Science, Specialization in Intelligent Systems — GPA 3.78 / 4.00
-- 🍎 Apple Developer Academy @BINUS (selected from a ~3% acceptance rate)
+- 🎓 B.Sc. Computer Science, Specialization in Intelligent Systems
+- 🍎 Apple Developer Academy @BINUS, Tangerang
 - 🔬 Currently going deep on computer vision, on-device ML, and medical-AI applications
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/michaelginting20) · mginting2011@gmail.com
 
